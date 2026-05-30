@@ -1,0 +1,24 @@
+.banner {
+  background-image: url("../../images/image.png");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 200px 0;
+  height: 200px;
+}
+
+.banner .container {
+  text-align: left;
+}
+.banner a {
+  color: white;
+  background-color: rgb(62, 62, 88);
+  display: inline-block;
+  padding: 15px 25px;
+  border-radius: 15px;
+  transition: background-color 0.5s;
+}
+
+.banner a:hover {
+  background-color: rgb(39, 39, 54);
+}

@@ -1,0 +1,27 @@
+.footer {
+  background-color: rgb(20, 20, 65);
+  height: 100px;
+  padding: 80px 0;
+  margin-top: 50px;
+}
+
+.footer .container {
+  color: white;
+}
+
+.icon {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.icon a {
+  font-size: 2rem;
+  color: white;
+  transition: color 0.5s;
+}
+
+.icon a:hover {
+  text-shadow: 0 0 1rem rgb(161, 161, 254);
+  color: rgb(241, 232, 220);
+}
